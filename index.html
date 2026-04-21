@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="main">
+
+    <!-- MAIN CARD -->
+    <div class="card-main">
+        <h1>AI Resume Analyzer</h1>
+        <p class="subtitle">Get instant AI-powered resume feedback</p>
+
+        <div class="input-group">
+            <input type="file" id="resume" accept=".pdf">
+            <input type="text" id="jobRole" placeholder="Enter job role (Frontend Developer)">
+        </div>
+
+        <button onclick="upload()">Analyze Resume</button>
+
+        <!-- LOADER -->
+        <div id="loader">
+    <div class="spinner"></div>
+</div>
+
+        <!-- SCORE -->
+        <div id="scoreBox" style="display:none;">
+            <h3>📊 Resume Score</h3>
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+            <span id="scoreText"></span>
+        </div>
+    </div>
+
+    <!-- RESULT (HIDDEN BY DEFAULT) -->
+    <div id="result" style="display:none;"></div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+</body>
+</html>
